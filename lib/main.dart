@@ -24,7 +24,7 @@ class _HomePageState extends State<HomePage> {
   FusedLocationProviderClient _locationService = FusedLocationProviderClient();
   Location _myLocation;
   LatLng _center;
-  double _zoom = 18;
+  final double _zoom = 18;
   bool _isCarParked = false;
   Set<Marker> _markers = {};
   Set<Polyline> _polylines = {};
